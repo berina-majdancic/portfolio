@@ -2,860 +2,516 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Berina Majdančić</title>
-  <link rel="shortcut icon" href="./assets/images/woman.png" type="image/x-icon">
-  <link rel="stylesheet" href="./assets/css/style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <meta property="og:image" content="https://berina-majdancic.github.io/portfolio/assets/images/blonde_avatar.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berina Majdančić | Software Engineering</title>
+    <meta name="description"
+        content="Software engineering student with C/C++, Linux, embedded and backend development experience.">
+    <link rel="shortcut icon" href="./assets/images/woman.png">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <meta property="og:image" content="https://berina-majdancic.github.io/portfolio/assets/images/blonde_avatar.png">
+    <style>
+
+    </style>
 </head>
 
 <body>
-  <main>
+    <main>
+        <aside class="sidebar" data-sidebar>
+            <div class="sidebar-info">
+                <figure class="avatar-box"><img src="./assets/images/blonde_avatar.png"
+                        alt="Illustrated avatar of Berina Majdančić"></figure>
+                <div class="info-content">
+                    <h1 class="name" title="Berina Majdančić">Berina Majdančić</h1>
+                    <p class="title">Software Engineering Student<br>C/C++ &amp; Systems Development</p>
+                </div><button class="info_more-btn" data-sidebar-btn aria-expanded="false"><span>Show
+                        Contacts</span><ion-icon name="chevron-down"></ion-icon></button>
+            </div>
+            <div class="sidebar-info_more">
+                <div class="separator"></div>
+                <ul class="contacts-list">
+                    <li class="contact-item">
+                        <div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div>
+                        <div class="contact-info">
+                            <p class="contact-title">Email</p><a class="contact-link"
+                                href="mailto:berina.majdancic.2019@gmail.com">berina.majdancic.2019@gmail.com</a>
+                        </div>
+                    </li>
+                    <li class="contact-item">
+                        <div class="icon-box"><ion-icon name="logo-linkedin"></ion-icon></div>
+                        <div class="contact-info">
+                            <p class="contact-title">LinkedIn</p><a class="contact-link"
+                                href="https://www.linkedin.com/in/berina-majdancic-437730266/">Berina Majdančić</a>
+                        </div>
+                    </li>
+                    <li class="contact-item">
+                        <div class="icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                        <div class="contact-info">
+                            <p class="contact-title">GitHub</p><a class="contact-link"
+                                href="https://github.com/berina-majdancic">berina-majdancic</a>
+                        </div>
+                    </li>
+                    <li class="contact-item">
+                        <div class="icon-box"><ion-icon name="location-outline"></ion-icon></div>
+                        <div class="contact-info">
+                            <p class="contact-title">Location</p>
+                            <address>Bosnia and Herzegovina</address>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+        <div class="main-content">
+            <nav class="navbar" aria-label="Main navigation">
+                <ul class="navbar-list">
+                    <li class="navbar-item"><button class="navbar-link active" data-nav-link="about"
+                            aria-current="page">About</button></li>
+                    <li class="navbar-item"><button class="navbar-link " data-nav-link="resume"
+                            aria-current="false">Resume</button></li>
+                    <li class="navbar-item"><button class="navbar-link " data-nav-link="portfolio"
+                            aria-current="false">Portfolio</button></li>
+                    <li class="navbar-item"><button class="navbar-link " data-nav-link="contact"
+                            aria-current="false">Contact</button></li>
+                </ul>
+            </nav>
+            <article class="about active" data-page="about">
+                <header>
+                    <h2 class="h2 article-title">About me</h2>
+                </header>
+                <section class="about-text">
+                    <p>I'm a Computer Science – Software Engineering student at eMPIRICOM with hands-on experience in
+                        C/C++ development, embedded systems and Linux-based backend software.</p>
+                    <p>At HTEC, I worked on real-time air quality data processing using multithreading, socket
+                        communication and PostgreSQL. At MAASU, I developed STM32 firmware for an automated vehicle
+                        gate, working with USART communication, requirements documentation and Google Test.</p>
+                    <p>My personal projects span embedded applications, C++ graphics and game development, and
+                        cross-platform software. I'm particularly interested in deepening my knowledge of systems
+                        programming, compiler engineering and performance-oriented software development.</p>
+                </section>
+                <div class="hero-links"><button data-jump="portfolio">Explore projects</button><button
+                        data-jump="resume">View experience</button><a href="https://github.com/berina-majdancic">GitHub
+                        ↗</a></div>
+                <section class="service">
+                    <h3 class="h3 service-title">Technical focus</h3>
+                    <ul class="service-list">
+                        <li class="service-item">
+                            <div class="service-icon-box"><ion-icon name="terminal-outline"></ion-icon></div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">C/C++ &amp; Systems</h4>
+                                <p class="service-item-text">Linux-based development, concurrent processing and socket
+                                    communication.</p>
+                            </div>
+                        </li>
+                        <li class="service-item">
+                            <div class="service-icon-box"><ion-icon name="hardware-chip-outline"></ion-icon></div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Embedded Development</h4>
+                                <p class="service-item-text">STM32 and Arduino firmware, sensor integration and hardware
+                                    interfacing.</p>
+                            </div>
+                        </li>
+                        <li class="service-item">
+                            <div class="service-icon-box"><ion-icon name="game-controller-outline"></ion-icon></div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Graphics &amp; Real-Time Software</h4>
+                                <p class="service-item-text">C++ gameplay programming, Unreal Engine 5 and SDL2.</p>
+                            </div>
+                        </li>
+                        <li class="service-item">
+                            <div class="service-icon-box"><ion-icon name="checkmark-done-outline"></ion-icon></div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Software Engineering</h4>
+                                <p class="service-item-text">Requirements, unit and integration testing, Git and Agile
+                                    collaboration.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+                <section class="testimonials">
 
-    <aside class="sidebar" data-sidebar>
+                    <h3 class="h3 testimonials-title">Certificates</h3>
+                    <ul class="testimonials-list has-scrollbar">
+                        <li class="testimonials-item">
+                            <div class="content-card" data-testimonials-item>
+                                <figure class="testimonials-avatar-box">
+                                    <img src="./assets/images/cisco.png" alt="English for IT 2" width="60"
+                                        data-testimonials-avatar>
+                                </figure>
+                                <h4 class="h4 testimonials-item-title" data-testimonials-title><a
+                                        href="https://www.credly.com/badges/391ef9ca-599d-4be8-9c1b-8fdab95a9d8c/public_url"><a
+                                            href="https://www.credly.com/badges/391ef9ca-599d-4be8-9c1b-8fdab95a9d8c/public_url">English
+                                            for
+                                            IT
+                                            2 - Cisco Networking
+                                            Academy</a></h4>
+                                <div class="testimonials-text" data-testimonials-text>
+                                    <p>
+                                        Completed Cisco's English for IT 2 course, enhancing my ability to communicate
+                                        effectively in
+                                        technical environments. The course covered advanced grammar, vocabulary, and
+                                        communication skills
+                                        tailored to IT roles such as software engineering, networking, and customer
+                                        support. Achieved B2
+                                        proficiency (CEFR) in English, demonstrating readiness to work in international,
+                                        English-speaking
+                                        tech teams.
+                                    </p>
+                                </div>
+                            </div>
+                        </li>
 
-      <div class="sidebar-info">
+                        <li class="testimonials-item">
+                            <div class="content-card" data-testimonials-item>
+                                <figure class="testimonials-avatar-box">
+                                    <img src="./assets/images/cisco.png" alt="Operating systems basics" width="60"
+                                        data-testimonials-avatar>
+                                </figure>
+                                <h4 class="h4 testimonials-item-title" data-testimonials-title><a
+                                        href="https://www.credly.com/badges/c414bcbf-7535-48e0-93c7-c194f279f9e6/email">Operating
+                                        systems basics - Cisco
+                                        Networking</a></h4>
+                                <div class="testimonials-text" data-testimonials-text>
+                                    <p>
+                                        Completed the Operating Systems Basics course offered by Cisco, which provided a
+                                        foundational
+                                        understanding of how operating systems function across various platforms,
+                                        including Windows, Linux,
+                                        Android, and iOS. The course covered essential concepts such as the purpose and
+                                        characteristics of
+                                        operating systems, basic OS security implementation, and configuring mobile
+                                        device network
+                                        connectivity and email. This knowledge has enhanced my ability to troubleshoot
+                                        and manage different
+                                        operating systems effectively, a crucial skill in today's diverse IT
+                                        environments.
+                                    </p>
+                                </div>
 
-        <figure class="avatar-box">
-          <img src="./assets/images/blonde_avatar.png" alt="Berina Majdancic">
-        </figure>
+                            </div>
+                        </li>
+                        <li class="testimonials-item">
+                            <div class="content-card" data-testimonials-item>
 
-        <div class="info-content">
-          <h1 class="name" title="Berina Majdancic">Berina Majdančić</h1>
+                                <figure class="testimonials-avatar-box">
+                                    <img src="./assets/images/gamedev.png" alt="GameDev" width="60"
+                                        data-testimonials-avatar>
+                                </figure>
 
-          <p class="title">Game Developer | CS Student</p>
+                                <h4 class="h4 testimonials-item-title" data-testimonials-title><a
+                                        href="https://www.gamedev.tv/courses/unreal-5-0-c-developer-learn-c-and-make-video-games"><a
+                                            href="https://www.gamedev.tv/courses/unreal-5-0-c-developer-learn-c-and-make-video-games">UE5
+                                            C++
+                                            Developer - GameDev</a></h4>
 
+                                <div class="testimonials-text" data-testimonials-text>
+                                    <p>
+                                        Completed a 2-month Unreal Engine 5 course focused on C++ game development.
+                                        Built 5 progressively
+                                        complex projects, starting with Blueprints and moving into C++. Gained hands-on
+                                        experience with
+                                        physics, components, animations, AI (Behavior Trees), UI, and core gameplay
+                                        systems like health,
+                                        shooting, and movement.
+
+
+                                    </p>
+                                </div>
+
+                            </div>
+                        </li>
+                        <li class="testimonials-item">
+                            <div class="content-card" data-testimonials-item>
+                                <figure class="testimonials-avatar-box">
+                                    <img src="./assets/images/cisco.png" alt="Operating systems basics" width="60"
+                                        data-testimonials-avatar>
+                                </figure>
+                                <h4 class="h4 testimonials-item-title" data-testimonials-title><a
+                                        href="https://www.credly.com/badges/0e458936-bdd3-412a-9708-4ec1a3ac7d4d/public_url">English
+                                        for
+                                        IT 1 - Cisco Networking</a>
+                                </h4>
+                                <div class="testimonials-text" data-testimonials-text>
+                                    <p>
+                                        Completed the English for IT 1 course by Cisco, designed to strengthen English
+                                        language skills in
+                                        a tech-focused context. The course covered key areas such as IT vocabulary,
+                                        professional
+                                        communication, job interview preparation, and writing emails and technical
+                                        documentation. It helped
+                                        me build confidence in using English in real-world IT environments, both in
+                                        written and spoken form,
+                                        and improved my ability to collaborate effectively in international teams.
+                                </div>
+
+                            </div>
+                        </li>
+
+                    </ul>
+
+                </section>
+            </article>
+            <article class="resume" data-page="resume">
+                <header>
+                    <h2 class="h2 article-title">Resume</h2>
+                </header>
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="briefcase-outline"></ion-icon></div>
+                        <h3 class="h3">Experience</h3>
+                    </div>
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Embedded Intern · <a
+                                    href="https://www.maasu.de">MAASU</a></h4><span>August - September 2025 ·
+                                Hybrid</span>
+                            <ul class="timeline-text detail-list">
+                                <li>Developed C/C++ firmware for an automated vehicle gate using STM32, USART
+                                    communication, a distance sensor and motor control.</li>
+                                <li>Worked with a Linux toolchain and the V-model development lifecycle; documented
+                                    requirements.</li>
+                                <li>Performed unit and integration testing with Google Test.</li>
+                            </ul>
+                        </li>
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Backend C++ Intern · <a href="https://htec.com/">HTEC</a>
+                            </h4><span>September - November 2024 · On-site</span>
+                            <ul class="timeline-text detail-list">
+                                <li>Developed C++ backend modules for real-time air quality data processing on Linux.
+                                </li>
+                                <li>Implemented multithreading and socket communication for concurrent sensor inputs.
+                                </li>
+                                <li>Built a server to calculate and store average air quality metrics in PostgreSQL.
+                                </li>
+                                <li>Used Google Test and Git in an Agile/Scrum team.</li>
+                            </ul>
+                        </li>
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Salesforce Developer Intern · <a
+                                    href="https://www.intermino.com">Intermino</a></h4><span>March - July 2024 ·
+                                Remote</span>
+                            <ul class="timeline-text detail-list">
+                                <li>Developed a full-stack timesheet application using Apex, HTML, CSS, JavaScript and
+                                    SOQL.</li>
+                                <li>Designed the data model and implemented scheduled email functionality.</li>
+                            </ul>
+                        </li>
+                    </ol>
+                </section>
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="school-outline"></ion-icon></div>
+                        <h3 class="h3">Education</h3>
+                    </div>
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">BSc Computer Science – Software Engineering</h4>
+                            <span>2023 – Present</span>
+                            <ul class="timeline-text detail-list">
+                                <li>College of Computing and Informatics eMPIRICOM · Tuzla, Bosnia and Herzegovina</li>
+                            </ul>
+                        </li>
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Electrical Engineering High School</h4><span>2019 –
+                                2023</span>
+                            <ul class="timeline-text detail-list">
+                                <li>Tuzla, Bosnia and Herzegovina · Electronics and computer systems fundamentals</li>
+                            </ul>
+                        </li>
+                    </ol>
+                </section>
+                <section class="skill">
+                    <h3 class="h3 skills-title">Technical skills</h3>
+                    <div class="content-card">
+                        <div class="skill-group">
+                            <h4 class="h4">Programming</h4>
+                            <p>C, C++, C#, Java, Python, JavaScript, Apex</p>
+                        </div>
+                        <div class="skill-group">
+                            <h4 class="h4">Systems &amp; embedded</h4>
+                            <p>Linux, multithreading, sockets, STM32, Arduino, USART</p>
+                        </div>
+                        <div class="skill-group">
+                            <h4 class="h4">Tools &amp; testing</h4>
+                            <p>Git, CMake, Google Test, Docker, Visual Studio, Keil</p>
+                        </div>
+                        <div class="skill-group">
+                            <h4 class="h4">Graphics &amp; applications</h4>
+                            <p>SDL2, Unreal Engine 5, JavaFX, .NET MAUI</p>
+                        </div>
+                        <div class="skill-group">
+                            <h4 class="h4">Databases</h4>
+                            <p>PostgreSQL, MySQL, SQLite, SQL</p>
+                        </div>
+                        <div class="skill-group">
+                            <h4 class="h4">Areas of interest</h4>
+                            <p>Compiler engineering, low-level software, operating systems, performance-oriented
+                                development</p>
+                        </div>
+                    </div>
+                </section>
+            </article>
+            <article class="portfolio" data-page="portfolio">
+                <header>
+                    <h2 class="h2 article-title">Portfolio</h2>
+                </header>
+                <section class="projects">
+                    <h3 class="h3 subheading">C/C++ &amp; embedded projects</h3>
+                    <p class="intro-note">Selected work in real-time programming, graphics and hardware integration.</p>
+                    <ul class="project-list">
+                        <li class="project-item active"><a href="https://github.com/berina-majdancic/scope-UE5-FPS">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                                    <img src="./assets/images/scope.png" alt="Scope project" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Scope</h3>
+                                <p class="project-category">C++ · Unreal Engine 5</p>
+                            </a>
+                            <p class="project-detail">First-person shooter with C++ gameplay systems, character
+                                movement, enemy AI and combat mechanics.</p>
+                        </li>
+                        <li class="project-item active"><a href="https://github.com/berina-majdancic/brick_breaker">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                                    <img src="./assets/images/brick_breaker.png" alt="Brick Breaker project"
+                                        loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Brick Breaker</h3>
+                                <p class="project-category">C++ · SDL2 · CMake</p>
+                            </a>
+                            <p class="project-detail">Desktop arcade game exploring game loops, 2D rendering, collision
+                                detection and build tooling.</p>
+                        </li>
+                        <li class="project-item active"><a href="https://github.com/berina-majdancic/Game_STM32108C8">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                                    <img src="./assets/images/stm.jpg" alt="Fruit Catcher project" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Fruit Catcher</h3>
+                                <p class="project-category">C/C++ · STM32 · OLED</p>
+                            </a>
+                            <p class="project-detail">Microcontroller game with joystick input, OLED output and three
+                                gameplay levels.</p>
+                        </li>
+                        <li class="project-item active"><a
+                                href="https://github.com/berina-majdancic/arduino-health-monitoring-system">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                                    <img src="./assets/images/arduino_health_system.png"
+                                        alt="Arduino Health Monitor project" loading="lazy">
+
+                                </figure>
+                                <h3 class="project-title">Arduino Health Monitor</h3>
+                                <p class="project-category">C++ · Arduino · LCD</p>
+                            </a>
+                            <p class="project-detail">Educational multi-sensor prototype with analog inputs,
+                                threshold-based alerts, RGB status and SOS control. BPM is simulated.</p>
+                        </li>
+                        <li class="project-item active" data-filter-item data-category="applications">
+
+                            <a href="https://github.com/berina-majdancic/task_manager">
+
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+
+                                    <img src="./assets/images/qt_app.png" alt="Task Manager" loading="lazy">
+                                </figure>
+
+                                <h3 class="project-title">Task Manager</h3>
+
+                                <p class="project-category">
+                                    C++ | Qt 6 | REST API | Django | PostgreSQL
+                                </p>
+                                <p class="project-detail">
+                                    <p class="project-detail">A full-stack task management application featuring a C++
+                                        desktop client built with Qt 6, a Django REST API backend, and PostgreSQL
+                                        storage.</p>
+                                </p>
+                            </a>
+                        </li>
+                    </ul>
+                    <h3 class="h3 subheading">Additional projects</h3>
+                    <ul class="project-list">
+                        <li class="project-item active"><a href="https://github.com/berina-majdancic/Sudoku">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                                    <img src="./assets/images/sudoku.png" alt="Sudoku MAUI project" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Sudoku</h3>
+                                <p class="project-category">C# · .NET MAUI · SQLite</p>
+                            </a>
+                            <p class="project-detail">Cross-platform puzzle application with interactive gameplay,
+                                validation and local puzzle storage. In development.</p>
+                        </li>
+                        <li class="project-item active"><a href="https://github.com/berina-majdancic/space_shooter">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                                    <img src="./assets/images/space_shooter.png" alt="Space Shooter project"
+                                        loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Space Shooter</h3>
+                                <p class="project-category">Java · JavaFX · MySQL</p>
+                            </a>
+                            <p class="project-detail">2D arcade game with object-oriented gameplay and database-backed
+                                functionality.</p>
+                        </li>
+                        <li class="project-item active"><a href="https://store.steampowered.com/app/4108620/Last_Case/">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                                    <img src="./assets/images/lastcase.png" alt="Last Case project" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Last Case</h3>
+                                <p class="project-category">Unreal Engine 5 · Blueprints</p>
+                            </a>
+                            <p class="project-detail">First-person escape-room puzzle game with a Steam store page.</p>
+                        </li>
+                        <li class="project-item active"><a href="https://github.com/berina-majdancic/Meme-Generator">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                                    <img src="./assets/images/meme.png" alt="Meme Generator project" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">Meme Generator</h3>
+                                <p class="project-category">React</p>
+                            </a>
+                            <p class="project-detail">Web application for creating memes.</p>
+                        </li>
+                        <li class="project-item active"><a href="https://github.com/berina-majdancic/digital_tv">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                                    <img src="./assets/images/digitaltv.png" alt="DigitalTV project" loading="lazy">
+                                </figure>
+                                <h3 class="project-title">DigitalTV</h3>
+                                <p class="project-category">Web development</p>
+                            </a>
+                            <p class="project-detail">Dynamic website project.</p>
+                        </li>
+                    </ul>
+                </section>
+            </article>
+            <article class="contact" data-page="contact">
+                <header>
+                    <h2 class="h2 article-title">Contact</h2>
+                </header>
+                <section class="about-text">
+                    <p>I'm open to software engineering internship opportunities, technical collaboration and
+                        discussions about systems and embedded software.</p>
+                </section>
+                <ul class="direct-links content-card">
+                    <li>Email: <a href="mailto:berina.majdancic.2019@gmail.com">berina.majdancic.2019@gmail.com</a></li>
+                    <li>LinkedIn: <a href="https://www.linkedin.com/in/berina-majdancic-437730266/">Berina Majdančić
+                            ↗</a></li>
+                    <li>GitHub: <a href="https://github.com/berina-majdancic">berina-majdancic ↗</a></li>
+                </ul>
+            </article>
         </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="mailto:berina.majdancic.2019@gmail.com" class="contact-link">berina.majdancic.2019@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">LinkedIn</p>
-
-              <a href="https://www.linkedin.com/in/berina-majdancic-437730266/" class="contact-link">Berina
-                Majdancic</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="logo-github"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">GitHub</p>
-
-              <a href="https://github.com/berina-majdancic" class="contact-link">berina-majdancic</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="1982-12-11">December 11, 2004</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Kalesija, FBiH, Bosnia and Herzegovina</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-    <div class="main-content">
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-
-        </header>
-
-        <section class="about-text">
-          <p>
-            I'm an aspiring game developer and a software engineering student with a strong foundation in C++ and a
-            passion for creating immersive gaming
-            experiences. My journey began with building desktop games, leading me to complete a comprehensive Unreal
-            Engine 5 C++ Game Development course. During this course, I developed five projects, enhancing my skills in
-            physics, interfaces, level design, components, lighting, animations, AI behavior trees, and more.
-          </p>
-          <p>
-            Building upon this foundation, I embarked on developing my own FPS game, 'Scope' which is still in progress.
-            This hands-on experience keeps solidifying my understanding of game mechanics and reinforcing my commitment
-            to continuous
-            learning.
-          </p>
-          <p>
-            In addition to game development, I've gained practical experience through internships as a Backend C++
-            Intern at HTEC, working on real-time air quality data processing systems, and as a Salesforce Developer
-            Intern at Intermino, developing a full-stack Timesheet App.
-          </p>
-          <p>
-            I'm currently pursuing a Bachelor's degree in Computer Science - Software Engineering at the College of
-            Computing and Informatics eMPIRICOM in Tuzla, Bosnia and Herzegovina.
-          </p>
-        </section>
-
-
-        <section class="service">
-
-          <h3 class="h3 service-title">What i'm doing</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/gamepad.png
-                " alt="design icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Game Development</h4>
-
-                <p class="service-item-text">
-                  Passionate game developer focused on Unreal Engine 5 and C++.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/embeded.png" alt="Web development icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Embeded Development</h4>
-
-                <p class="service-item-text">
-                  Enthusiast experienced in C/C++ development for STM32.
-                </p>
-              </div>
-
-            </li>
-
-
-
-          </ul>
-
-        </section>
-
-
-        <section class="testimonials">
-
-          <h3 class="h3 testimonials-title">Certificates</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/gamedev.png" alt="GameDev" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title><a
-                    href="https://www.gamedev.tv/courses/unreal-5-0-c-developer-learn-c-and-make-video-games"><a
-                      href="https://www.gamedev.tv/courses/unreal-5-0-c-developer-learn-c-and-make-video-games">UE5 C++
-                      Developer - GameDev</a></h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Completed a 2-month Unreal Engine 5 course focused on C++ game development. Built 5 progressively
-                    complex projects, starting with Blueprints and moving into C++. Gained hands-on experience with
-                    physics, components, animations, AI (Behavior Trees), UI, and core gameplay systems like health,
-                    shooting, and movement.
-
-
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/cisco.png" alt="English for IT 2" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title><a
-                    href="https://www.credly.com/badges/391ef9ca-599d-4be8-9c1b-8fdab95a9d8c/public_url"><a
-                      href="https://www.credly.com/badges/391ef9ca-599d-4be8-9c1b-8fdab95a9d8c/public_url">English for
-                      IT
-                      2 - Cisco Networking
-                      Academy</a></h4>
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Completed Cisco's English for IT 2 course, enhancing my ability to communicate effectively in
-                    technical environments. The course covered advanced grammar, vocabulary, and communication skills
-                    tailored to IT roles such as software engineering, networking, and customer support. Achieved B2
-                    proficiency (CEFR) in English, demonstrating readiness to work in international, English-speaking
-                    tech teams.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/cisco.png" alt="Operating systems basics" width="60"
-                    data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title><a
-                    href="https://www.credly.com/badges/c414bcbf-7535-48e0-93c7-c194f279f9e6/email">Operating
-                    systems basics - Cisco
-                    Networking</a></h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Completed the Operating Systems Basics course offered by Cisco, which provided a foundational
-                    understanding of how operating systems function across various platforms, including Windows, Linux,
-                    Android, and iOS. The course covered essential concepts such as the purpose and characteristics of
-                    operating systems, basic OS security implementation, and configuring mobile device network
-                    connectivity and email. This knowledge has enhanced my ability to troubleshoot and manage different
-                    operating systems effectively, a crucial skill in today's diverse IT environments.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/cisco.png" alt="Operating systems basics" width="60"
-                    data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title><a
-                    href="https://www.credly.com/badges/0e458936-bdd3-412a-9708-4ec1a3ac7d4d/public_url">English for
-                    IT 1 - Cisco Networking</a>
-                </h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Completed the English for IT 1 course by Cisco, designed to strengthen English language skills in
-                    a tech-focused context. The course covered key areas such as IT vocabulary, professional
-                    communication, job interview preparation, and writing emails and technical documentation. It helped
-                    me build confidence in using English in real-world IT environments, both in written and spoken form,
-                    and improved my ability to collaborate effectively in international teams.
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <!--<img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>-->
-              </figure>
-
-              <!--<img src="./assets/images/icon-quote.svg" alt="quote icon">-->
-            </div>
-
-           
-
-          </section>
-
-        </div>
-
-
-      </article>
-
-
-
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">College of Computing and Informatics eMPIRICOM</h4>
-
-              <span>2023 — Present</span>
-
-              <p class="timeline-text">
-                Currently pursuing a Bachelor's degree in Computer Science - Software Engineering at the College of
-                Computing and Informatics eMPIRICOM in Tuzla, Bosnia and Herzegovina.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">High School of Electrical Engineering</h4>
-
-              <span>2019 — 2023</span>
-
-              <p class="timeline-text">
-                I graduated from the Electrical Engineering High School in Tuzla, where I gained foundational knowledge
-                in electronics, computer systems, embedded technologies. Started my journey in programming and got
-                familiar with C++, Java, which sparked my interest in software development.
-              </p>
-
-            </li>
-
-
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Experience</h3>
-          </div>
-
-          <ol class="timeline-list">
-            <li class="timeline-item">
-
-
-              <h4 class="h4 timeline-item-title">Embedded Intern<a href="https://www.maasu.de">MAASU</a></h4>
-
-              <span>Aug 2025 — Oct 2025, Hybrid</span>
-
-              <div class="timeline-text">
-                <ul>
-                  <li>Built automated vehicle gate system using STM32, distance sensor, and motor-controlled ramp on
-                    Linux development environment.</li>
-                  <li>
-                    Programmed C/C++ firmware with USART communication for real-time vehicle detection and ramp control.
-                  </li>
-                  <li>
-                    Implemented V-model development process and wrote formal requirements documentation following
-                    industry standards.
-                  </li>
-                  <li>
-                    Conducted comprehensive unit and integration testing using Google Test framework to ensure system
-                    reliability.</li>
-                  <li>Validated sensor-based trigger logic to automatically raise/lower gate for approaching vehicles.
-                  </li>
-                </ul>
-              </div>
-            </li>
-            <li class="timeline-item">
-            <li class="timeline-item">
-
-
-              <h4 class="h4 timeline-item-title">Backend C++ Intern<a href="https://htec.com/">HTEC</a></h4>
-
-              <span>Sep 2024 — November 2024, On-site</span>
-
-              <div class="timeline-text">
-                <ul>
-                  <li>Developed C++ modules for real-time air quality data processing.</li>
-                  <li>Implemented multithreading to handle concurrent sensor inputs.</li>
-                  <li>Established socket-based protocols for efficient data reception.</li>
-                  <li>Built a server to compute and store average air quality metrics in PostgreSQL.</li>
-                  <li>Conducted unit testing with Google Test to ensure data reliability.</li>
-                  <li>Managed version control using Git on a Linux-based system.</li>
-                  <li>Collaborated in Agile/Scrum teams, participating in daily stand-ups and sprint planning.</li>
-                  <li>Enhanced system concurrency for efficient multi-sensor data handling.</li>
-                </ul>
-              </div>
-            </li>
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Salesforce Developer Intern
-                <a href="Salesforce Developer Intern">Intermino</a>
-              </h4>
-
-              <span>March 2024 - July 2024, Remote</span>
-
-              <div class="timeline-text">
-                <ul>
-                  <li>Developed a full-stack Timesheet App on Salesforce using Apex, HTML, CSS, JavaScript, and SOQL.
-                  </li>
-                  <li>Created Apex Controllers for database interactions and implemented Scheduled Apex for automated
-                    emails with MAD token authorization.</li>
-                  <li>Designed and implemented the app's data model within Salesforce.</li>
-                  <li>Presented project updates and progress reports to stakeholders.</li>
-                  <li>Gained expertise in Salesforce Lightning, Apex, Visualforce, and database management.</li>
-                  <li>Participated in team meetings to discuss progress, ideas, and challenges.</li>
-                </ul>
-
-              </div>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">C++</h5>
-                <data value="90">90%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">UE5</h5>
-                <data value="60">60%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 60%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">English</h5>
-                <data value="95">95%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 95%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Java</h5>
-                <data value="70">70%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-          <!--
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web design</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Applications</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web development</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web design</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Applications</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web development</button>
-              </li>
-
-            </ul>
-
-          </div>
--->
-          <ul class="project-list">
-            <li class="project-item  active" data-filter-item data-category="games">
-              <a href="https://store.steampowered.com/app/4108620/Last_Case/?beta=0">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/lastcase.png" alt="lastcase" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Last Case - Steam</h3>
-
-                <p class="project-category">Escape room | UE5 Blueprints | Coming in 2026</p>
-
-              </a>
-            </li>
-            <li class="project-item  active" data-filter-item data-category="games">
-              <a href="https://github.com/berina-majdancic/scope">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/scope.png" alt="scope" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Scope</h3>
-
-                <p class="project-category">FPS Game | UE5 C++</p>
-
-              </a>
-            </li>
-            <li class="project-item  active" data-filter-item data-category="games">
-              <a href="https://github.com/berina-majdancic/space_shooter">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/space_shooter.png" alt="space_shooter" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Space Shooter</h3>
-
-                <p class="project-category">Desktop Game | JavaFX | MySQL</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="games">
-              <a href="https://github.com/berina-majdancic/brick_breaker">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/brick_breaker.png" alt="brick_breaker" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Brick Breaker</h3>
-
-                <p class="project-category">Desktop Game | C++ | SDL</p>
-
-              </a>
-            </li>
-
-
-            <li class="project-item  active" data-filter-item data-category="games">
-              <a href="https://github.com/berina-majdancic/Game_STM32108C8">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/stm.jpg" alt="stm" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Fruit Catcher</h3>
-
-                <p class="project-category">STM32 Microcontroller Game | C/C++</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="https://github.com/berina-majdancic/Meme-Generator">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/meme.png" alt="meme_generator" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Meme Generator</h3>
-
-                <p class="project-category">React App</p>
-
-              </a>
-            </li>
-
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="https://github.com/berina-majdancic/digital_tv">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/digitaltv.png" alt="DigitalTV" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">DigitalTV</h3>
-
-                <p class="project-category">Dynamic Website</p>
-
-              </a>
-            </li>
-
-
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d17982.962562031902!2d18.87622837274928!3d44.43754873156693!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4759457a908db9d5%3A0xcfa1df4a7aa5fece!2sKalesija%20Grad!5e1!3m2!1sbs!2sba!4v1748545770775!5m2!1sbs!2sba"
-              width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade" width="400" height="300" loading="lazy"></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form class="form" data-form id="contactForm">
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-              <li class="contact-item">
-
-                <div class="icon-box">
-                  <ion-icon name="mail-outline"></ion-icon>
-                </div>
-
-                <div class="contact-info">
-                  <p class="contact-title">Email</p>
-
-                  <a href="mailto:berina.majdancic.2019@gmail.com"
-                    class="contact-link">berina.majdancic.2019@gmail.com</a>
-                </div>
-
-              </li>
-              <!-- <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>-->
-            </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
-
-          </form>
-
-        </section>
-
-      </article>
-
-    </div>
-
-  </main>
-
-
-  <script src="./assets/js/script.js"></script>
-
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+    </main>
+    <script>const pages = [...document.querySelectorAll('[data-page]')]; const nav = [...document.querySelectorAll('[data-nav-link]')]; function showPage(name) { if (!pages.some(p => p.dataset.page === name)) name = 'about'; pages.forEach(p => p.classList.toggle('active', p.dataset.page === name)); nav.forEach(b => { const active = b.dataset.navLink === name; b.classList.toggle('active', active); b.setAttribute('aria-current', active ? 'page' : 'false'); }); window.scrollTo(0, 0); } function navigate(name) { if (location.hash.slice(1) === name) showPage(name); else location.hash = name; } nav.forEach(b => b.addEventListener('click', () => navigate(b.dataset.navLink))); document.querySelectorAll('[data-jump]').forEach(b => b.addEventListener('click', () => navigate(b.dataset.jump))); window.addEventListener('hashchange', () => showPage(location.hash.slice(1))); showPage(location.hash.slice(1)); const sidebar = document.querySelector('[data-sidebar]'), toggle = document.querySelector('[data-sidebar-btn]'); toggle.addEventListener('click', () => { toggle.setAttribute('aria-expanded', String(sidebar.classList.toggle('active'))); });</script>
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
 </body>
 
 </html>
